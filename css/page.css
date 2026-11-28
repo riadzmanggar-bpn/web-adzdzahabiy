@@ -5731,3 +5731,874 @@
 
 }
  
+
+/* ==========================================================
+   EDUKASI BIAS - COLORFUL KIDS DESIGN
+========================================================== */
+
+.bias-education-section {
+    padding: 75px 0 90px;
+    background: #fffdf7;
+    overflow: hidden;
+}
+
+.bias-section-heading,
+.bias-subheading {
+    text-align: center;
+    max-width: 780px;
+    margin: 0 auto 40px;
+}
+
+.bias-section-heading > span,
+.bias-subheading > span {
+    display: inline-block;
+    margin-bottom: 10px;
+    padding: 7px 18px;
+    border-radius: 30px;
+    background: #fff0bf;
+    color: #b17b00;
+    font-size: .8rem;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.bias-section-heading h2,
+.bias-subheading h2 {
+    color: #25364b;
+    font-size: 2.3rem;
+    font-weight: 800;
+    line-height: 1.25;
+    margin-bottom: 12px;
+}
+
+.bias-section-heading p,
+.bias-subheading p {
+    color: #687587;
+    font-size: 1rem;
+    line-height: 1.8;
+    margin: 0;
+}
+
+
+/* ==========================================================
+   INTRO BIAS
+========================================================== */
+
+.bias-intro-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 25px;
+    padding: 32px;
+    margin-bottom: 25px;
+    background: linear-gradient(135deg, #e6f8ee, #f1fff6);
+    border: 2px solid #c8ecd7;
+    border-radius: 24px;
+    box-shadow: 0 8px 22px rgba(25,135,84,.06);
+    transition: .3s ease;
+}
+
+.bias-intro-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 14px 30px rgba(25,135,84,.12);
+}
+
+.bias-intro-icon {
+    width: 75px;
+    height: 75px;
+    flex: 0 0 75px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #28a76a;
+    color: #fff;
+    border-radius: 20px;
+    font-size: 2rem;
+}
+
+.bias-intro-card h3 {
+    color: #17663b;
+    font-size: 1.5rem;
+    font-weight: 800;
+    margin: 0 0 12px;
+}
+
+.bias-intro-card p {
+    color: #40544a;
+    font-size: 1rem;
+    line-height: 1.8;
+    margin-bottom: 12px;
+}
+
+
+/* BULAN */
+
+.bias-month-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.bias-month {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 12px 18px;
+    border-radius: 13px;
+    font-size: .85rem;
+    font-weight: 800;
+}
+
+.bias-month small {
+    width: 100%;
+    padding-left: 25px;
+    font-size: .78rem;
+    font-weight: 500;
+}
+
+.bias-month.august {
+    background: #fff0bd;
+    color: #9b7000;
+}
+
+.bias-month.november {
+    background: #dceeff;
+    color: #1769a3;
+}
+
+
+/* ==========================================================
+   TUJUAN BIAS
+========================================================== */
+
+.bias-purpose-card {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    padding: 25px 30px;
+    margin-bottom: 85px;
+    background: #fff0f2;
+    border: 2px solid #ffd5dc;
+    border-radius: 20px;
+}
+
+.bias-purpose-icon {
+    width: 62px;
+    height: 62px;
+    flex: 0 0 62px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f07891;
+    color: #fff;
+    border-radius: 17px;
+    font-size: 1.7rem;
+}
+
+.bias-purpose-card h3 {
+    color: #bc4662;
+    font-size: 1.3rem;
+    font-weight: 800;
+    margin-bottom: 7px;
+}
+
+.bias-purpose-card p {
+    color: #704b55;
+    margin: 0;
+    line-height: 1.8;
+}
+
+
+/* ==========================================================
+   SUB HEADING
+========================================================== */
+
+.bias-subheading {
+    margin-bottom: 35px;
+}
+
+.bias-subheading > span {
+    background: #e4eaff;
+    color: #5869b4;
+}
+
+
+/* ==========================================================
+   GRID PENYAKIT
+========================================================== */
+
+.bias-disease-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+    margin-bottom: 85px;
+}
+
+.bias-disease-card {
+    position: relative;
+    min-height: 260px;
+    padding: 28px 25px;
+    border: 2px solid transparent;
+    border-radius: 22px;
+    overflow: hidden;
+    transition:
+        transform .3s ease,
+        box-shadow .3s ease;
+}
+
+.bias-disease-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 15px 30px rgba(0,0,0,.09);
+}
+
+.bias-disease-icon {
+    width: 62px;
+    height: 62px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 18px;
+    background: rgba(255,255,255,.75);
+    font-size: 1.8rem;
+    margin-bottom: 18px;
+}
+
+.bias-disease-card h3 {
+    color: #263747;
+    font-size: 1.25rem;
+    font-weight: 800;
+    margin-bottom: 10px;
+}
+
+.bias-disease-card p {
+    color: #4e5b67;
+    font-size: .92rem;
+    line-height: 1.75;
+    margin: 0;
+}
+
+.bias-number {
+    position: absolute;
+    top: 20px;
+    right: 23px;
+    font-size: 1rem;
+    font-weight: 800;
+    opacity: .35;
+}
+
+
+/* ==========================================================
+   WARNA KARTU
+========================================================== */
+
+.bias-green {
+    background: #e6f7eb;
+    border-color: #c6ebd0;
+}
+
+.bias-green .bias-disease-icon,
+.bias-green .bias-grade-icon {
+    color: #198754;
+}
+
+.bias-blue {
+    background: #e4f3ff;
+    border-color: #c6e4fa;
+}
+
+.bias-blue .bias-disease-icon,
+.bias-blue .bias-grade-icon {
+    color: #1686c5;
+}
+
+.bias-pink {
+    background: #ffebf0;
+    border-color: #f9d1dc;
+}
+
+.bias-pink .bias-disease-icon,
+.bias-pink .bias-grade-icon {
+    color: #d95778;
+}
+
+.bias-yellow {
+    background: #fff6d9;
+    border-color: #f4e5a7;
+}
+
+.bias-yellow .bias-disease-icon,
+.bias-yellow .bias-grade-icon {
+    color: #c18a00;
+}
+
+.bias-purple {
+    background: #f0eaff;
+    border-color: #ded1fa;
+}
+
+.bias-purple .bias-disease-icon,
+.bias-purple .bias-grade-icon {
+    color: #8055b5;
+}
+
+.bias-orange {
+    background: #fff0e3;
+    border-color: #f9d7ba;
+}
+
+.bias-orange .bias-disease-icon,
+.bias-orange .bias-grade-icon {
+    color: #dc7139;
+}
+
+
+/* ==========================================================
+   KARTU VAKSIN
+========================================================== */
+
+.bias-vaccine-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 25px;
+    padding: 35px;
+    margin-bottom: 85px;
+    background: linear-gradient(135deg, #eee8ff, #f9f4ff);
+    border: 2px solid #ded1fa;
+    border-radius: 24px;
+    transition: .3s ease;
+}
+
+.bias-vaccine-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(128,85,181,.10);
+}
+
+.bias-vaccine-icon {
+    width: 75px;
+    height: 75px;
+    flex: 0 0 75px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #9067cf;
+    color: #fff;
+    border-radius: 20px;
+    font-size: 2rem;
+}
+
+.bias-small-label {
+    color: #8055b5;
+    font-size: .78rem;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.bias-vaccine-card h2 {
+    color: #65439a;
+    font-size: 1.6rem;
+    font-weight: 800;
+    margin: 5px 0 12px;
+}
+
+.bias-vaccine-card p {
+    color: #574d66;
+    font-size: .95rem;
+    line-height: 1.8;
+    margin-bottom: 12px;
+}
+
+.bias-vaccine-card p:last-child {
+    margin-bottom: 0;
+}
+
+
+/* ==========================================================
+   JADWAL IMUNISASI
+========================================================== */
+
+.bias-schedule-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+    margin-bottom: 25px;
+}
+
+.bias-schedule-card {
+    padding: 27px;
+    border: 2px solid transparent;
+    border-radius: 22px;
+    transition: .3s ease;
+}
+
+.bias-schedule-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 13px 30px rgba(0,0,0,.09);
+}
+
+
+/* HEADER KELAS */
+
+.bias-grade-heading {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 18px;
+}
+
+.bias-grade-icon {
+    width: 57px;
+    height: 57px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255,255,255,.8);
+    border-radius: 16px;
+    font-size: 1.65rem;
+}
+
+.bias-grade-heading span {
+    display: block;
+    color: #687587;
+    font-size: .72rem;
+    font-weight: 800;
+    letter-spacing: 1.3px;
+}
+
+.bias-grade-heading h3 {
+    color: #263747;
+    font-size: 1.5rem;
+    font-weight: 800;
+    margin: 2px 0 0;
+}
+
+
+/* USIA */
+
+.bias-age {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 13px;
+    margin-bottom: 17px;
+    border-radius: 10px;
+    background: rgba(255,255,255,.7);
+    color: #52616e;
+    font-size: .85rem;
+}
+
+
+/* ITEM VAKSIN */
+
+.bias-vaccine-item {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 15px 17px;
+    margin-top: 10px;
+    border-radius: 14px;
+    background: rgba(255,255,255,.85);
+}
+
+.bias-month-tag {
+    display: inline-block;
+    padding: 5px 12px;
+    margin-bottom: 8px;
+    border-radius: 20px;
+    font-size: .68rem;
+    font-weight: 800;
+    letter-spacing: .7px;
+}
+
+.bias-month-tag.august {
+    background: #fff0bd;
+    color: #946b00;
+}
+
+.bias-month-tag.november {
+    background: #dceeff;
+    color: #1769a3;
+}
+
+.bias-vaccine-item strong {
+    color: #293b4c;
+    font-size: 1rem;
+}
+
+.bias-vaccine-item small {
+    color: #75818d;
+    margin-top: 3px;
+    font-size: .8rem;
+}
+
+
+/* INTERVAL */
+
+.bias-interval {
+    display: flex;
+    align-items: flex-start;
+    gap: 9px;
+    padding: 12px 14px;
+    margin-top: 12px;
+    border-radius: 12px;
+    background: rgba(255,255,255,.75);
+    color: #52616e;
+    font-size: .83rem;
+    line-height: 1.6;
+}
+
+.bias-interval i {
+    margin-top: 3px;
+    flex-shrink: 0;
+}
+
+
+/* KETERANGAN */
+
+.bias-schedule-note {
+    display: flex;
+    align-items: flex-start;
+    gap: 13px;
+    padding: 20px 23px;
+    margin-bottom: 70px;
+    background: #fff6d9;
+    border: 1px solid #f4e5a7;
+    border-radius: 16px;
+}
+
+.bias-schedule-note > i {
+    color: #c18a00;
+    font-size: 1.35rem;
+    margin-top: 3px;
+}
+
+.bias-schedule-note p {
+    color: #68562a;
+    font-size: .9rem;
+    line-height: 1.8;
+    margin: 0;
+}
+
+
+/* ==========================================================
+   BANNER PENUTUP
+========================================================== */
+
+.bias-cheerful-banner {
+    position: relative;
+    padding: 45px 30px;
+    text-align: center;
+    border-radius: 25px;
+    overflow: hidden;
+    background: linear-gradient(135deg, #198754, #39b878);
+    color: #fff;
+}
+
+.bias-cheerful-banner > i {
+    display: block;
+    margin-bottom: 12px;
+    color: #ffe17a;
+    font-size: 2.5rem;
+}
+
+.bias-cheerful-banner h2 {
+    color: #fff;
+    font-size: 2rem;
+    font-weight: 800;
+    margin-bottom: 12px;
+}
+
+.bias-cheerful-banner p {
+    color: rgba(255,255,255,.95);
+    font-size: 1rem;
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+.bias-cheerful-banner span {
+    display: inline-block;
+    padding: 9px 20px;
+    border-radius: 30px;
+    background: #fff0bd;
+    color: #8c6500;
+    font-size: .9rem;
+    font-weight: 800;
+}
+
+
+/* ==========================================================
+   TABLET
+========================================================== */
+
+@media (max-width: 991.98px) {
+
+    .bias-disease-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+
+/* ==========================================================
+   MOBILE
+========================================================== */
+
+@media (max-width: 767.98px) {
+
+    .bias-education-section {
+        padding: 55px 0 65px;
+    }
+
+    .bias-section-heading h2,
+    .bias-subheading h2 {
+        font-size: 1.7rem;
+    }
+
+    .bias-section-heading p,
+    .bias-subheading p {
+        font-size: .9rem;
+    }
+
+    .bias-intro-card,
+    .bias-vaccine-card {
+        display: block;
+        padding: 23px 20px;
+        border-radius: 19px;
+    }
+
+    .bias-intro-icon,
+    .bias-vaccine-icon {
+        width: 58px;
+        height: 58px;
+        margin-bottom: 17px;
+        font-size: 1.6rem;
+        border-radius: 15px;
+    }
+
+    .bias-intro-card h3 {
+        font-size: 1.3rem;
+    }
+
+    .bias-purpose-card {
+        align-items: flex-start;
+        padding: 20px;
+        margin-bottom: 60px;
+    }
+
+    .bias-purpose-icon {
+        width: 48px;
+        height: 48px;
+        flex-basis: 48px;
+        font-size: 1.3rem;
+    }
+
+    .bias-purpose-card h3 {
+        font-size: 1.1rem;
+    }
+
+    .bias-disease-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+        margin-bottom: 60px;
+    }
+
+    .bias-disease-card {
+        min-height: auto;
+        padding: 23px 21px;
+    }
+
+    .bias-disease-card h3 {
+        font-size: 1.15rem;
+    }
+
+    .bias-vaccine-card {
+        margin-bottom: 60px;
+    }
+
+    .bias-schedule-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .bias-schedule-card {
+        padding: 22px 19px;
+    }
+
+    .bias-schedule-note {
+        margin-bottom: 50px;
+        padding: 16px;
+    }
+
+    .bias-cheerful-banner {
+        padding: 35px 20px;
+    }
+
+    .bias-cheerful-banner h2 {
+        font-size: 1.55rem;
+    }
+
+    .bias-month-list {
+        flex-direction: column;
+    }
+
+}
+
+.bias-reference {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin-top: 25px;
+    padding: 14px 16px;
+    background: #f5f7fa;
+    border-left: 3px solid #1685bd;
+    border-radius: 8px;
+    color: #64748b;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.bias-reference i {
+    color: #1685bd;
+    font-size: 18px;
+    flex-shrink: 0;
+    margin-top: 2px;
+}
+
+.bias-reference p {
+    margin: 3px 0 0;
+}
+/* POPUP BIAS */
+.bias-modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 99999;
+    background: rgba(15, 23, 42, 0.65);
+    padding: 20px;
+    align-items: center;
+    justify-content: center;
+}
+
+.bias-modal.active {
+    display: flex;
+}
+
+.bias-modal-content {
+    width: 100%;
+    max-width: 650px;
+    max-height: 85vh;
+    background: #fff;
+    border-radius: 18px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 15px 50px rgba(0,0,0,.25);
+    animation: biasModalShow .25s ease;
+}
+
+@keyframes biasModalShow {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.bias-modal-header {
+    padding: 18px 22px;
+    background: #f0f7fc;
+    border-bottom: 1px solid #e5eaf0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.bias-modal-header span {
+    color: #1685bd;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.bias-modal-close {
+    width: 36px;
+    height: 36px;
+    border: none;
+    border-radius: 50%;
+    background: #fff;
+    color: #334155;
+    font-size: 16px;
+}
+
+.bias-modal-body {
+    padding: 25px;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+}
+
+.bias-modal-body h3 {
+    color: #26374d;
+    font-size: 23px;
+    font-weight: 800;
+    margin-bottom: 18px;
+}
+
+.bias-modal-body p {
+    color: #526174;
+    font-size: 14px;
+    line-height: 1.85;
+    text-align: justify;
+    margin-bottom: 15px;
+}
+
+.bias-modal-footer {
+    padding: 14px 22px;
+    border-top: 1px solid #e5eaf0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #fafcff;
+}
+
+.bias-modal-footer span {
+    color: #8491a2;
+    font-size: 12px;
+}
+
+.bias-modal-footer button {
+    border: none;
+    background: #1685bd;
+    color: white;
+    padding: 9px 22px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+/* MOBILE */
+@media (max-width: 576px) {
+    .bias-modal {
+        padding: 12px;
+    }
+
+    .bias-modal-content {
+        max-height: 88vh;
+        border-radius: 15px;
+    }
+
+    .bias-modal-body {
+        padding: 20px;
+    }
+
+    .bias-modal-body h3 {
+        font-size: 21px;
+    }
+}
+
+/* Sembunyikan daftar detail penyakit di halaman utama */
+.bias-detail-section2 {
+    display: none !important;
+}
