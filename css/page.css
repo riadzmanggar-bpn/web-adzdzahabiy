@@ -6777,3 +6777,221 @@
         margin-bottom: 4px;
     }
 }
+
+/* ==========================================
+   VERIFIKASI KEASLIAN PDF - SHA256
+   RTQ AL IMAM ADZ DZAHABIY
+========================================== */
+
+#pdfVerificationSection {
+    margin-top: 30px;
+    padding: 25px;
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-top: 4px solid #176b45;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+}
+
+#pdfVerificationSection h3 {
+    color: #176b45;
+    font-size: 1.35rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+#pdfVerificationSection > p {
+    color: #64748b;
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+
+/* INPUT PDF */
+
+#pdfFileInput {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    background: #f8fafc;
+    border: 1px dashed #94a3b8;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+#pdfFileInput::file-selector-button {
+    background: #e8f3ed;
+    color: #176b45;
+    border: 1px solid #b7d9c5;
+    border-radius: 6px;
+    padding: 9px 14px;
+    margin-right: 12px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+/* BUTTON VERIFIKASI */
+
+#verifyPdfButton {
+    display: inline-block;
+    background: #176b45;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 22px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+#verifyPdfButton:hover {
+    background: #105536;
+    transform: translateY(-1px);
+}
+
+#verifyPdfButton:disabled {
+    background: #94a3b8;
+    cursor: wait;
+    transform: none;
+}
+
+/* HASIL VERIFIKASI */
+
+#pdfHashResult {
+    margin-top: 20px;
+    padding: 18px 20px;
+    border-radius: 10px;
+    border: 1px solid #e2e8f0;
+    background: #f8fafc;
+    transition: all 0.25s ease;
+}
+
+#pdfHashStatus {
+    font-size: 1.15rem;
+    font-weight: 800;
+    margin: 0 0 8px;
+    display: flex;
+    align-items: center;
+    gap: 9px;
+}
+
+#pdfHashMessage {
+    font-size: 14px;
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* STATUS VALID - HIJAU */
+
+#pdfHashResult.status-valid {
+    background: #ecfdf3;
+    border: 1px solid #86d4a5;
+    border-left: 5px solid #16834b;
+}
+
+#pdfHashResult.status-valid #pdfHashStatus {
+    color: #137642;
+}
+
+#pdfHashResult.status-valid #pdfHashStatus::before {
+    content: "✓";
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 27px;
+    height: 27px;
+    border-radius: 50%;
+    background: #16834b;
+    color: #ffffff;
+    font-size: 17px;
+}
+
+/* STATUS TIDAK VALID - MERAH */
+
+#pdfHashResult.status-invalid {
+    background: #fff1f2;
+    border: 1px solid #fda4af;
+    border-left: 5px solid #dc2626;
+}
+
+#pdfHashResult.status-invalid #pdfHashStatus {
+    color: #b91c1c;
+}
+
+#pdfHashResult.status-invalid #pdfHashStatus::before {
+    content: "✕";
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 27px;
+    height: 27px;
+    border-radius: 50%;
+    background: #dc2626;
+    color: #ffffff;
+    font-size: 16px;
+}
+
+/* STATUS GAGAL - MERAH */
+
+#pdfHashResult.status-error {
+    background: #fff1f2;
+    border: 1px solid #fda4af;
+    border-left: 5px solid #dc2626;
+}
+
+#pdfHashResult.status-error #pdfHashStatus {
+    color: #b91c1c;
+}
+
+/* STATUS PERHATIAN - KUNING */
+
+#pdfHashResult.status-warning {
+    background: #fffbeb;
+    border: 1px solid #fcd34d;
+    border-left: 5px solid #d97706;
+}
+
+#pdfHashResult.status-warning #pdfHashStatus {
+    color: #92400e;
+}
+
+/* STATUS PROSES - BIRU */
+
+#pdfHashResult.status-processing {
+    background: #eff6ff;
+    border: 1px solid #93c5fd;
+    border-left: 5px solid #2563eb;
+}
+
+#pdfHashResult.status-processing #pdfHashStatus {
+    color: #1d4ed8;
+}
+
+/* MOBILE */
+
+@media (max-width: 576px) {
+
+    #pdfVerificationSection {
+        padding: 18px;
+        margin-top: 22px;
+    }
+
+    #pdfVerificationSection h3 {
+        font-size: 1.15rem;
+    }
+
+    #pdfFileInput {
+        font-size: 12px;
+    }
+
+    #verifyPdfButton {
+        width: 100%;
+    }
+
+    #pdfHashResult {
+        padding: 15px;
+    }
+
+}

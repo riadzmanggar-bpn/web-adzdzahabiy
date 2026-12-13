@@ -167,6 +167,46 @@
 
                     </div>
 
+
+                    <!-- ================================= -->
+                    <!-- VERIFIKASI KEASLIAN PDF SHA-256 -->
+                    <!-- ================================= -->
+
+                    <section id="pdfVerificationSection">
+
+                        <h3>Verifikasi Keaslian PDF</h3>
+
+                        <p>
+                            Unggah file PDF yang ingin diperiksa
+                            untuk memastikan keasliannya.
+                        </p>
+
+                        <input
+                            type="file"
+                            id="pdfFileInput"
+                            accept=".pdf,application/pdf"
+                        >
+
+                        <button
+                            type="button"
+                            id="verifyPdfButton"
+                        >
+                            Verifikasi Keaslian PDF
+                        </button>
+
+                        <div id="pdfHashResult" aria-live="polite">
+
+                            <h4 id="pdfHashStatus"></h4>
+
+                            <p id="pdfHashMessage">
+                                Belum dilakukan pemeriksaan.
+                            </p>
+
+                        </div>
+
+                    </section>
+
+
                     <div class="quote mt-4">
                         <strong>Catatan Verifikasi</strong>
 
