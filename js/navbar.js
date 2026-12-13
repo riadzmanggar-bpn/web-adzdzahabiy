@@ -119,7 +119,9 @@ document.addEventListener("DOMContentLoaded", function () {
 
         kaldik: "kaldik.html",
 
-        prestasi: "prestasi.html"
+        prestasi: "prestasi.html",
+
+        verifikasi: "verifikasi-ttd.html"
 
     };
 
