@@ -1,127 +1,75 @@
-
-// ==========================================================
-// VERIFIKASI TANDA TANGAN DIGITAL
-// Rumah Tahfizhul Qur'an Al Imam Adz Dzahabiy
-// ==========================================================
+// ========================================
+// VERIFIKASI DOKUMEN MELALUI QR
+// ========================================
 
 const VERIFY_API_URL =
 "https://script.google.com/macros/s/AKfycbz3-EJ-bmq9J4XPH_g64qFyCGfdS4cd96-Zxps92SmfFlUe5wlcJIL8zZ6D5sdoXhJttQ/exec";
 
-// ==========================================================
-// ELEMENT HTML
-// ==========================================================
-
-const verifyPanel = document.getElementById("documentVerifyPanel");
-
-// ==========================================================
-// TAMPILKAN STATUS
-// ==========================================================
-
-function setStatus(message, type = "info") {
-
-    if (!verifyPanel) return;
-
-    const status = document.getElementById("verifyStatus");
-
-    if (!status) return;
-
-    status.className = "alert alert-" + type;
-    status.textContent = message;
-    status.hidden = false;
-}
-
-// ==========================================================
-// TAMPILKAN DATA DOKUMEN
-// ==========================================================
-
-function setDocumentData(data) {
-
-    const fields = {
-        verifyNama: data.namaPenandatangan,
-        verifyJabatan: data.jabatan,
-        verifyFile: data.namaFile,
-        verifyHalaman: data.jumlahHalaman,
-        verifyTanggal: data.tanggalTerbit,
-        verifyStatus: data.status
-    };
-
-    Object.entries(fields).forEach(([id, value]) => {
-
-        const element = document.getElementById(id);
-
-        if (element) {
-            element.textContent = value ?? "-";
-        }
-
-    });
-}
-
-// ==========================================================
-// VERIFIKASI DOKUMEN
-// ==========================================================
+document.addEventListener("DOMContentLoaded", verifyDocument);
 
 async function verifyDocument() {
 
     const params = new URLSearchParams(window.location.search);
     const documentId = params.get("id");
 
-    if (!verifyPanel) return;
+    const app = document.getElementById("ttdApp");
+    const panel = document.getElementById("documentVerifyPanel");
 
-    verifyPanel.hidden = false;
+    if (!documentId) return;
 
-    if (!documentId) {
+    if (app) app.hidden = true;
+    if (panel) panel.hidden = false;
 
-        setStatus(
-            "ID dokumen tidak ditemukan. Silakan pindai QR Code pada dokumen.",
-            "warning"
-        );
-
-        return;
-    }
-
-    setStatus("Sedang memeriksa keabsahan dokumen...", "info");
+    setText("verificationStatus", "Memeriksa Dokumen");
+    setText("verificationMessage", "Sedang menghubungkan ke sistem verifikasi.");
 
     try {
 
-        const url =
-            VERIFY_API_URL +
-            "?action=verify&id=" +
-            encodeURIComponent(documentId);
+        const url = VERIFY_API_URL
+            + "?action=verify&id="
+            + encodeURIComponent(documentId);
 
         const response = await fetch(url);
-        const data = await response.json();
+        const result = await response.json();
 
-        if (!data.success) {
+        console.log("Hasil verifikasi:", result);
 
-            setStatus(
-                data.message || "Dokumen tidak ditemukan atau belum terdaftar.",
-                "danger"
-            );
-
-            return;
+        if (!result.success || !result.document) {
+            throw new Error(result.message || "Dokumen tidak ditemukan.");
         }
 
-        setDocumentData(data);
+        // Data berada di dalam objek result.document
+        const doc = result.document;
 
-        setStatus(
-            "Dokumen terdaftar dalam sistem verifikasi TTD Rumah Tahfizhul Qur'an Al Imam Adz Dzahabiy.",
-            "success"
+        setText("verifyDocumentId", doc.id);
+        setText("verifySigner", doc.namaPenandatangan);
+        setText("verifyPosition", doc.jabatan);
+        setText("verifyFileName", doc.namaFile);
+        setText("verifyPageCount", doc.jumlahHalaman);
+        setText("verifyIssueDate", doc.tanggalTerbit);
+        setText("verifyDocStatus", doc.status);
+
+        setText("verificationStatus", "Dokumen Terdaftar");
+        setText(
+            "verificationMessage",
+            "Dokumen berhasil diverifikasi dalam database Rumah Tahfizhul Qur'an Al Imam Adz Dzahabiy."
         );
 
     } catch (error) {
 
-        console.error("Verifikasi TTD:", error);
+        console.error("Verifikasi gagal:", error);
 
-        setStatus(
-            "Tidak dapat menghubungi server verifikasi. Silakan coba kembali.",
-            "danger"
-        );
+        setText("verificationStatus", "Verifikasi Gagal");
+        setText("verificationMessage", error.message);
 
     }
 }
 
-// ==========================================================
-// JALANKAN VERIFIKASI SAAT HALAMAN DIBUKA
-// ==========================================================
+function setText(id, value) {
 
-document.addEventListener("DOMContentLoaded", verifyDocument);
+    const element = document.getElementById(id);
+
+    if (element) {
+        element.textContent = value || "-";
+    }
+}
