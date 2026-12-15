@@ -91,9 +91,177 @@
 
             </div>
 
+            <!-- ================================= -->
+            <!-- PANEL PENCARIAN DAN SCAN QR -->
+            <!-- ================================= -->
 
-            
-            <!-- VERIFIKASI DOKUMEN DARI QR -->
+            <div id="documentSearchPanel">
+
+                <div class="verify-card">
+
+                    <div class="text-center mb-4">
+
+                        <div class="value-icon mx-auto mb-3">
+                            <i class="bi bi-shield-check"></i>
+                        </div>
+
+                        <h2>Verifikasi Dokumen Digital</h2>
+
+                        <p>
+                            Periksa keaslian pencatatan dokumen
+                            Rumah Tahfizhul Qur'an Al Imam Adz Dzahabiy.
+                        </p>
+
+                    </div>
+
+                    <!-- SCAN KAMERA -->
+
+                    <section class="mb-4">
+
+                        <h3>
+                            <i class="bi bi-camera"></i>
+                            Scan QR Code
+                        </h3>
+
+                        <div id="qr-reader"
+                            style="width:100%; display:none;">
+                        </div>
+
+                        <button
+                            type="button"
+                            id="startQRScanner"
+                            class="btn btn-primary w-100 mb-2">
+
+                            <i class="bi bi-camera"></i>
+                            Scan dengan Kamera
+
+                        </button>
+
+                        <button
+                            type="button"
+                            id="stopQRScanner"
+                            class="btn btn-secondary w-100 mb-2"
+                            hidden>
+
+                            Tutup Kamera
+
+                        </button>
+
+                    </section>
+
+
+                    <hr>
+
+
+                    <!-- UPLOAD QR -->
+
+                    <section class="my-4">
+
+                        <h3>
+                            <i class="bi bi-image"></i>
+                            Upload Gambar QR
+                        </h3>
+
+                        <p>
+                            Pilih gambar atau screenshot dokumen
+                            yang berisi QR Code.
+                        </p>
+
+                        <input
+                            type="file"
+                            id="qrImageInput"
+                            class="form-control"
+                            accept="image/*">
+
+                        <button
+                            type="button"
+                            id="uploadQRButton"
+                            class="btn btn-outline-primary w-100 mt-2">
+
+                            <i class="bi bi-upload"></i>
+                            Baca QR dari Gambar
+
+                        </button>
+
+                    </section>
+
+
+                    <hr>
+
+
+                    <!-- PASTE QR -->
+
+                    <section class="my-4">
+
+                        <h3>
+                            <i class="bi bi-clipboard"></i>
+                            Paste Screenshot QR
+                        </h3>
+
+                        <div
+                            id="qrPasteArea"
+                            tabindex="0"
+                            class="form-control text-center p-4"
+                            style="min-height:100px; cursor:pointer;">
+
+                            <i class="bi bi-clipboard-plus fs-2"></i>
+
+                            <p class="mb-0 mt-2">
+                                Klik area ini kemudian tekan Ctrl + V
+                            </p>
+
+                        </div>
+
+                        <div id="qrPasteMessage"
+                            class="mt-2"
+                            aria-live="polite">
+                        </div>
+
+                    </section>
+
+
+                    <hr>
+
+
+                    <!-- MANUAL DOCUMENT ID -->
+
+                    <section class="my-4">
+
+                        <h3>
+                            <i class="bi bi-search"></i>
+                            Cari berdasarkan ID Dokumen
+                        </h3>
+
+                        <input
+                            type="text"
+                            id="documentSearchId"
+                            class="form-control"
+                            placeholder="Masukkan ID Dokumen">
+
+                        <button
+                            type="button"
+                            id="documentSearchButton"
+                            class="btn btn-primary w-100 mt-2">
+
+                            <i class="bi bi-search"></i>
+                            Periksa Dokumen
+
+                        </button>
+
+                    </section>
+
+
+                    <div id="documentSearchMessage"
+                        class="mt-3"
+                        aria-live="polite">
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
             <div id="documentVerifyPanel" hidden>
 
                 <div class="verify-card">
@@ -231,8 +399,7 @@
 
                             <p>
                                 Data administrasi dan arsip dokumen dikelola
-                                menggunakan layanan Google, termasuk
-                                Google Sheets dan Google Drive.
+                                menggunakan layanan Google.
                             </p>
 
                             <p>
@@ -263,6 +430,7 @@
     <script src="../js/klik-foto.js"></script>
 
     <!-- TTD APPLICATION -->
+    <script src="https://unpkg.com/html5-qrcode@2.3.8/html5-qrcode.min.js"></script>
     <script src="../js/verifikasi-ttd.js"></script>
   
 
