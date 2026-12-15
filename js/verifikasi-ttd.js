@@ -7,6 +7,7 @@
 const VERIFY_API_URL =
 "https://script.google.com/macros/s/AKfycbxCRMDsIEMI2h4LVe-8F1Nb1NJaGZTIakiPpUKHxovcCz4B6mQWMpbKN_wkEEZFF5Ef-Q/exec";
 
+
 let currentDocumentId = null;
 
 document.addEventListener("DOMContentLoaded", function() {
