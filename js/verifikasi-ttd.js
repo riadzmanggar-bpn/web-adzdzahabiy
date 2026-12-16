@@ -180,6 +180,7 @@ async function verifyDocument(inputValue) {
         setText("verifyDocumentId", doc.id);
         setText("verifySigner", doc.namaPenandatangan);
         setText("verifyPosition", doc.jabatan);
+        setText("verifyCompany", doc.instansi);
         setText("verifyFileName", doc.namaFile);
         setText("verifyPageCount", doc.jumlahHalaman);
         setText("verifyIssueDate", formatDateTime(doc.tanggalTerbit));
